@@ -4,7 +4,7 @@
 [![Zero Data Retention](https://img.shields.io/badge/GDPR-Zero_Data_Retention-059669)](https://levelpdf.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
-Zero-dependency **GitHub Action** by **[LevelPDF.com](https://levelpdf.com)** that validates **European `EN 16931` electronic invoices** (**German `XRechnung 3.0`**, **French `Factur-X 1.07 ISO 19005-3 PDF/A-3b`**, **`ZUGFeRD 2.3 / 2.4`**, **Belgian `Peppol BIS Billing 3.0 UBL`**, and **Polish `KSeF FA(3)`**) on every pull request — posting inline GitHub annotations and a rich Markdown Job Summary table with **zero data retention** and **no API key required**.
+Zero-dependency **GitHub Action** by **[LevelPDF.com](https://levelpdf.com)** that validates **European `EN 16931` electronic invoices** (**German `XRechnung 3.0`**, **French `Factur-X 1.07 ISO 19005-3 PDF/A-3b`**, **`ZUGFeRD 2.3 / 2.4`**, **Belgian `Peppol BIS Billing 3.0 UBL`**, **Polish `KSeF FA(3)`**, **Italian `FatturaPA 1.2.2 (SdI)`**, and **Spanish `Facturae 3.2.2 (FACe / VeriFactu)`**) on every pull request — posting inline GitHub annotations and a rich Markdown Job Summary table with **zero data retention** and **no API key required**.
 
 ---
 
@@ -58,9 +58,10 @@ jobs:
 
 ## Related Zero-Upload Browser Tools & Remote MCP Server
 
-- **[LevelPDF.com Global Studio (21 Free Zero-Upload Tools)](https://levelpdf.com)**
+- **[LevelPDF.com Global Studio (26 Free Zero-Upload Tools · 708 Localized Pages)](https://levelpdf.com)**
 - **[Free E-Invoice Generator (No Login)](https://levelpdf.com/en/free-e-invoice-generator)** · **[E-Rechnung erstellen kostenlos (DE)](https://levelpdf.com/de/e-rechnung-erstellen-kostenlos)** · **[Générateur Factur-X Gratuit (FR)](https://levelpdf.com/fr/generateur-factur-x-gratuit)**
-- **[EN 16931 Schematron Validator & 1-Click BR-CO-15 Auto-Fix](https://levelpdf.com/en/en16931-schematron-validator)**
+- **[SAP S/4HANA & Dynamics 365 EN 16931 Test Fixture Generator](https://levelpdf.com/en/sap-dynamics-365-en16931-xrechnung-peppol-test-file-generator)**
+- **[EN 16931 Schematron Validator & SHA-256 PDF Audit Certificate](https://levelpdf.com/en/en16931-schematron-validator)**
 - **[Zero-Install Streamable-HTTP Remote MCP Endpoint (`https://levelpdf.com/mcp`)](https://levelpdf.com/mcp)**
 - **[Official Stdio / Docker MCP Server (`francis-lhj1994/levelpdf-mcp`)](https://github.com/francis-lhj1994/levelpdf-mcp)**
 
