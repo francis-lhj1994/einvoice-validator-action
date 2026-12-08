@@ -1,0 +1,38 @@
+name: 'EN 16931 E-Invoice & PDF/A-3b Validator'
+description: 'Validate European EN 16931 e-invoices (XRechnung 3.0, Factur-X 1.07 PDF/A-3b, ZUGFeRD 2.4, Peppol BIS 3.0, KSeF) in CI via LevelPDF.com.'
+author: 'LevelPDF.com'
+branding:
+  icon: 'shield'
+  color: 'green'
+
+inputs:
+  files:
+    description: 'Comma- or newline-separated file paths or directory paths containing .xml or Factur-X/ZUGFeRD .pdf e-invoices.'
+    required: true
+    default: 'fixtures'
+  auto-fix:
+    description: 'Automatically recalculate BR-CO-10..16 exact-cent summations and missing currencyID attributes.'
+    required: false
+    default: 'false'
+  fail-on-error:
+    description: 'Fail the workflow step if any e-invoice violates EN 16931, KoSIT XRechnung, or Peppol Schematron rules.'
+    required: false
+    default: 'true'
+  api-url:
+    description: 'Stateless zero-retention LevelPDF Edge endpoint.'
+    required: false
+    default: 'https://levelpdf.com'
+
+outputs:
+  valid:
+    description: 'Whether every audited invoice file passed EN 16931 validation ("true" or "false").'
+  checked-count:
+    description: 'Number of .xml and .pdf invoice files audited.'
+  error-count:
+    description: 'Total validation error count across all audited files.'
+  badge-markdown:
+    description: 'Embeddable EN 16931 Verified README badge markdown.'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.mjs'
