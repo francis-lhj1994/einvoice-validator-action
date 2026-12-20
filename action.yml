@@ -1,5 +1,5 @@
 name: 'EN 16931 E-Invoice & PDF/A-3b Validator'
-description: 'Validate European EN 16931 e-invoices (XRechnung 3.0, Factur-X 1.07 PDF/A-3b, ZUGFeRD 2.4, Peppol BIS 3.0, KSeF) in CI via LevelPDF.com.'
+description: 'Validate European EN 16931 e-invoices (XRechnung 3.0, Factur-X 1.07 PDF/A-3b, ZUGFeRD 2.4, Peppol BIS 3.0, KSeF, FatturaPA, Facturae) in CI.'
 author: 'LevelPDF.com'
 branding:
   icon: 'shield'

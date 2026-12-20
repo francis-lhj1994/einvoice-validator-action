@@ -74,7 +74,7 @@ async function run() {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
-        'User-Agent': 'levelpdf-einvoice-validator-action/1.0.0',
+        'User-Agent': 'levelpdf-einvoice-validator-action/2.4.0',
       },
       body: JSON.stringify(payload),
     });
