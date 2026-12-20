@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>einvoice-validator-action — GitHub Action for EN 16931 XRechnung, Factur-X &amp; Peppol CI/CD</title>
+  <meta name="description" content="Zero-secret GitHub Action to validate XRechnung 3.0, Factur-X 1.07 PDF/A-3b, ZUGFeRD 2.4, Peppol BIS 3.0, KSeF FA(3), FatturaPA &amp; Facturae fixtures in CI/CD pull requests." />
+  <link rel="canonical" href="https://francis-lhj1994.github.io/einvoice-validator-action/" />
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; color: #0f172a; background: #f8fafc; line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 26px; margin-bottom: 20px; }
+    h1 { font-size: 26px; margin: 0 0 10px; }
+    h2 { font-size: 19px; margin: 0 0 12px; }
+    p, li { color: #475569; }
+    pre { background: #0f172a; color: #f8fafc; padding: 14px 16px; border-radius: 12px; overflow-x: auto; font-size: 13px; }
+    a { color: #1d4ed8; font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1><code>einvoice-validator-action</code> — Automated EN 16931 E-Invoice CI/CD Gate</h1>
+      <p>Catch broken <code>XRechnung 3.0</code> (including <code>KoSIT BR-DE-18 #SKONTO#</code>), <code>Factur-X 1.07 PDF/A-3b</code>, <code>ZUGFeRD 2.4</code>, <code>Peppol BIS 3.0</code>, <code>KSeF FA(3)</code>, <code>FatturaPA</code>, and <code>Facturae</code> XML/PDF fixtures on every pull request with zero API keys.</p>
+<pre><code>- name: Validate EN 16931 E-Invoices
+  uses: francis-lhj1994/einvoice-validator-action@v1
+  with:
+    files: "fixtures/**/*.xml"</code></pre>
+      <ul>
+        <li><a href="https://levelpdf.com/en/en16931-einvoice-rest-api">Stateless EN 16931 REST API &amp; OpenAPI 3.1 Playground</a></li>
+        <li><a href="https://levelpdf.com/de/e-rechnungspflicht-2027-check-rechner">German Jan 1, 2027 (§ 14 UStG) E-Invoice Mandate Readiness Checker</a></li>
+        <li><a href="https://levelpdf.com/en/pdf-to-pdfa-converter">Zero-Upload ISO 19005-3 PDF/A-3b Archival Converter</a></li>
+        <li><a href="https://levelpdf.com/en/redact-pdf">Zero-Trace GDPR Local PDF Redactor</a></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
