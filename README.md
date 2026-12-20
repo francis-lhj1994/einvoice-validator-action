@@ -58,13 +58,13 @@ jobs:
 
 ## Related Zero-Upload Browser Tools & Remote MCP Server
 
-- **[LevelPDF.com Global Studio (32 Free Zero-Upload Tools · 1,100 Localized Pages)](https://levelpdf.com)**
-- **[Bulk E-Invoice XML to SEPA pain.001 Bank Batch XML (ISO 20022)](https://levelpdf.com/en/einvoice-xml-to-sepa-pain001-bank-batch-xml)** · **[E-Invoice XML to DATEV EXTF & French FEC CSV](https://levelpdf.com/en/einvoice-xml-to-datev-extf-fec-accounting-csv)**
-- **[Free E-Invoice Generator (No Login)](https://levelpdf.com/en/free-e-invoice-generator)** · **[E-Rechnung erstellen kostenlos (DE)](https://levelpdf.com/de/e-rechnung-erstellen-kostenlos)** · **[Générateur Factur-X Gratuit (FR)](https://levelpdf.com/fr/generateur-factur-x-gratuit)**
+- **[LevelPDF.com Global Studio (33 Free Zero-Upload Tools · 1,170 Localized Pages)](https://levelpdf.com)**
+- **[ISO 20022 camt.053 Bank Statement XML to Excel/DATEV CSV & E-Invoice Reconciler](https://levelpdf.com/en/camt053-bank-statement-xml-to-excel-csv-einvoice-reconciler)** · **[Bulk E-Invoice XML to SEPA pain.001 Bank Batch XML (ISO 20022)](https://levelpdf.com/en/einvoice-xml-to-sepa-pain001-bank-batch-xml)**
+- **[E-Invoice XML to DATEV EXTF & French FEC CSV](https://levelpdf.com/en/einvoice-xml-to-datev-extf-fec-accounting-csv)** · **[Free E-Invoice Generator (No Login)](https://levelpdf.com/en/free-e-invoice-generator)**
 - **[SAP S/4HANA & Dynamics 365 EN 16931 Test Fixture Generator](https://levelpdf.com/en/sap-dynamics-365-en16931-xrechnung-peppol-test-file-generator)** · **[PDF vs. XML IBAN-Fraud Detector](https://levelpdf.com/en/hybrid-pdf-xml-discrepancy-iban-fraud-checker)**
-- **[EN 16931 Schematron Validator & SHA-256 PDF Audit Certificate](https://levelpdf.com/en/en16931-schematron-validator)** · **[E-Invoice XML to Excel (.CSV) & JSON](https://levelpdf.com/en/convert-einvoice-xml-to-excel-csv-json)**
-- **[Zero-Install Streamable-HTTP Remote MCP Endpoint (`https://levelpdf.com/mcp`)](https://levelpdf.com/mcp)** · **[Glama MCP Directory](https://glama.ai/mcp/servers/francis-lhj1994/levelpdf-mcp)**
-- **[Official Anthropic MCP Registry (`io.github.francis-lhj1994/levelpdf-mcp` v2.4.0)](https://github.com/francis-lhj1994/levelpdf-mcp)** · **[Official CLI (`npx -y github:francis-lhj1994/en16931-cli`)](https://github.com/francis-lhj1994/en16931-cli)**
+- **[EN 16931 Schematron Validator & 2027 Supplier Pre-Check Portal](https://levelpdf.com/en/en16931-schematron-validator)** · **[E-Invoice XML to Excel (.CSV) & JSON](https://levelpdf.com/en/convert-einvoice-xml-to-excel-csv-json)**
+- **[Zero-Install Streamable-HTTP Remote MCP Endpoint (`https://levelpdf.com/mcp` · 9 Tools)](https://levelpdf.com/mcp)** · **[Glama MCP Directory](https://glama.ai/mcp/servers/francis-lhj1994/levelpdf-mcp)**
+- **[Official Anthropic MCP Registry (`io.github.francis-lhj1994/levelpdf-mcp` v2.5.0)](https://github.com/francis-lhj1994/levelpdf-mcp)** · **[Official CLI (`npx -y github:francis-lhj1994/en16931-cli`)](https://github.com/francis-lhj1994/en16931-cli)**
 
 ## License
 
