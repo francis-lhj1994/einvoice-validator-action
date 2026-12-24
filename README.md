@@ -4,6 +4,12 @@
 [![Zero Data Retention](https://img.shields.io/badge/GDPR-Zero_Data_Retention-059669)](https://levelpdf.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
+> [!TIP]
+> **Inspect, Fix & Convert E-Invoices Visually in Your Browser (0 Bytes Uploaded · Free · No Login):**
+> - **[Open LevelPDF.com Browser Studio (39 Free Local PDF & EN 16931 Tools) →](https://levelpdf.com)**
+> - **[Download 18 Free CI/CD Sample XML & ZUGFeRD PDF/A-3b Test Fixtures (.ZIP) →](https://levelpdf.com/en/xrechnung-zugferd-peppol-sample-xml-pdf-download)** (`https://github.com/francis-lhj1994/eu-einvoice-samples`)
+> - **[Bulk 1–500 Peppol / XRechnung XML → A4 PDF (.ZIP) & Batch Auto-Fixer →](https://levelpdf.com/en/bulk-peppol-xrechnung-xml-to-pdf-batch-validator)**
+
 Zero-dependency **GitHub Action** by **[LevelPDF.com](https://levelpdf.com)** that validates **European `EN 16931` electronic invoices** (**German `XRechnung 3.0`**, **French `Factur-X 1.07 ISO 19005-3 PDF/A-3b`**, **`ZUGFeRD 2.3 / 2.4`**, **Belgian `Peppol BIS Billing 3.0 UBL`**, **Polish `KSeF FA(3)`**, **Italian `FatturaPA 1.2.2 (SdI)`**, and **Spanish `Facturae 3.2.2 (FACe / VeriFactu)`**) on every pull request — posting inline GitHub annotations and a rich Markdown Job Summary table with **zero data retention** and **no API key required**.
 
 ---
